@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='utf-8'?>
+<addons>
+  <addon id="plugin.video.tariq.twitchbridge" name="Twitch Bridge" version="0.5.3" provider-name="Surprise_7">
+    <requires>
+      <import addon="xbmc.python" version="3.0.0" />
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="main.py">
+      <provides>video</provides>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+      <summary lang="ar">تصفح قنوات Twitch المتابَعة والأكثر مشاهدة والفئات، وتشغيل بدون إعلانات عبر حاوية محلية</summary>
+      <summary lang="en">Browse followed Twitch channels, top streams and categories, and watch ad-free via a local sidecar</summary>
+      <description lang="ar">يشغّل بثوث Twitch المباشرة عبر حاوية Docker محلية تشغّل Streamlink وتمنع الإعلانات المدمجة بطريقة vaft: عند ظهور إعلان تُطلب نفس القناة بصيغة مشغّل نظيفة. مصمم لـ CoreELEC 21 Omega على Ugoos AM6B+، بدون مكتبات ثقيلة داخل Kodi. الواجهة عربية وإنجليزية حسب لغة Kodi، والتحديثات تلقائية عبر مستودع Twitch Bridge.</description>
+      <description lang="en">Plays Twitch live streams through a local Docker sidecar running Streamlink, with vaft-style ad handling: when a stitched ad appears, the same channel is requested as a clean player type. Designed for CoreELEC 21 Omega on Ugoos AM6B+: no heavy dependencies inside Kodi, all resolving/filtering happens in the arm64 container. Arabic and English UI following Kodi's language setting, with automatic updates via the Twitch Bridge repository.</description>
+      <platform>all</platform>
+      <license>GPL-3.0-only</license>
+      <assets>
+        <icon>resources/icon.png</icon>
+      </assets>
+    </extension>
+  </addon>
+  <addon id="plugin.video.tariq.world" name="Tariq World" version="0.5.2" provider-name="Surprise_7">
+    <requires>
+      <import addon="xbmc.python" version="3.0.0" />
+      <import addon="plugin.video.themoviedb.helper" version="5.0.0" optional="true" />
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="main.py">
+      <provides>video</provides>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+      <summary lang="ar">عالم طارق: مجموعات ومجلدات وكتالوجات مرتبة تتحدث تلقائيًا</summary>
+      <summary lang="en">Tariq World: nested collections, folders and self-updating catalogs</summary>
+      <description lang="ar">قسم كامل داخل واجهتك: حسب وقتك، اكتشف، المنصات والشبكات، ومجموعاتي. كوليكشن داخل كوليكشن، وكل كتالوج قائمة حية من TMDbHelper تشتغل بمصادرك الحالية. خفيفة، بدون خدمة خلفية وبدون استهلاك مفهرسات. منتقي صور بصري وتعديل داخل الإضافة (تغيير الصور والتعديل): تشوف الصورة قبل ما تختارها، تخفي وتظهر المجلدات، تشيل المكرر، والعقود مجلد واحد مغلق، 10 صور لكل قسم ومجلد من مصادرها (Kaptain وKollection وJoryuZero وUltraMax وXperience وNuvio) مع الشكر، والافتراضي خط رجعة. التحديثات عبر مستودع Tariq World داخل Kodi.</description>
+      <description lang="en">A full section inside your interface: For Your Moment, Discover, Platforms &amp; Networks, and My Collections. Collections inside collections; every catalog is a live TMDbHelper list played with your existing sources. Light, no background service, no indexer requests. Visual artwork picker and editing inside the addon (Artwork &amp; Edit): see each image before choosing, hide/show folders, remove duplicates, decades in one closed folder, 10 per section/folder from their sources (Kaptain, Kollection, JoryuZero, UltraMax, Xperience, Nuvio), with thanks; default is the rollback. Updates via the Tariq World repository inside Kodi.</description>
+      <platform>all</platform>
+      <license>GPL-3.0-only</license>
+      <assets>
+        <icon>resources/icon_v0_5_2.png</icon>
+        <fanart>resources/fanart_v0_5_2.jpg</fanart>
+      </assets>
+      <news>v0.5.2: Visual artwork picker + in-addon edit controls (hide/show, remove duplicates, decades one closed folder); awards/decades artwork de-duplicated; Arabic settings fixed; repository OTA updates.</news>
+    </extension>
+  </addon>
+  <addon id="repository.tariq.addons" name="Tariq Addons Repository" version="1.0.0" provider-name="Surprise_7">
+    <extension point="xbmc.addon.repository" name="Tariq Addons Repository">
+      <dir>
+        <info compressed="false">https://raw.githubusercontent.com/iTariq87/tariq-addons/main/addons.xml</info>
+        <checksum>https://raw.githubusercontent.com/iTariq87/tariq-addons/main/addons.xml.md5</checksum>
+        <datadir zip="true">https://raw.githubusercontent.com/iTariq87/tariq-addons/main/</datadir>
+      </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+      <summary lang="ar">مستودع إضافات طارق: Twitch Bridge وTariq World معًا</summary>
+      <summary lang="en">Tariq Addons repository: Twitch Bridge and Tariq World together</summary>
+      <description lang="ar">مستودع واحد لتحديثات إضافتَي Twitch Bridge وTariq World. ثبّته مرة واحدة، وبعدها تحدّث الإضافتين من داخل Kodi وقت ما تبغى، بدون ملفات مضغوطة. تثبيتاتك وإعداداتك الحالية تبقى كما هي.</description>
+      <description lang="en">One repository for Twitch Bridge and Tariq World updates. Install once; then update both addons from inside Kodi whenever you choose, no zip files. Your existing installs and settings stay as they are.</description>
+      <platform>all</platform>
+      <license>GPL-3.0-only</license>
+      <assets>
+        <icon>resources/icon.png</icon>
+      </assets>
+    </extension>
+  </addon>
+</addons>
