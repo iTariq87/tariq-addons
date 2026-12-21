@@ -19,7 +19,7 @@
       </assets>
     </extension>
   </addon>
-  <addon id="plugin.video.tariq.world" name="Tariq World" version="0.5.4" provider-name="Surprise_7">
+  <addon id="plugin.video.tariq.world" name="Tariq World" version="0.5.5" provider-name="Surprise_7">
     <requires>
       <import addon="xbmc.python" version="3.0.0" />
       <import addon="plugin.video.themoviedb.helper" version="5.0.0" optional="true" />
@@ -35,10 +35,10 @@
       <platform>all</platform>
       <license>GPL-3.0-only</license>
       <assets>
-        <icon>resources/icon_v0_5_4.png</icon>
-        <fanart>resources/fanart_v0_5_4.jpg</fanart>
+        <icon>resources/icon_v0_5_5.png</icon>
+        <fanart>resources/fanart_v0_5_5.jpg</fanart>
       </assets>
-      <news>v0.5.4: Movie Franchises inside My Collections - Batman, Bond, Marvel MCU, DC, Star Wars, LOTR/Hobbit, Harry Potter, Fast, Mission Impossible, John Wick and more famous series as live TMDB collections, with source artwork picker per franchise.</news>
+      <news>v0.5.5: Cleaner root - section descriptions and fanart fill the top, plus Hide Back Arrow (..) toggle in Artwork &amp; Edit (Kodi-wide, remote Back still works).</news>
     </extension>
   </addon>
   <addon id="repository.tariq.addons" name="Tariq Addons Repository" version="1.0.0" provider-name="Surprise_7">
