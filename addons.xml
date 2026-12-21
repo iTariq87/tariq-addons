@@ -19,7 +19,7 @@
       </assets>
     </extension>
   </addon>
-  <addon id="plugin.video.tariq.world" name="Tariq World" version="0.5.2" provider-name="Surprise_7">
+  <addon id="plugin.video.tariq.world" name="Tariq World" version="0.5.3" provider-name="Surprise_7">
     <requires>
       <import addon="xbmc.python" version="3.0.0" />
       <import addon="plugin.video.themoviedb.helper" version="5.0.0" optional="true" />
@@ -35,10 +35,10 @@
       <platform>all</platform>
       <license>GPL-3.0-only</license>
       <assets>
-        <icon>resources/icon_v0_5_2.png</icon>
-        <fanart>resources/fanart_v0_5_2.jpg</fanart>
+        <icon>resources/icon_v0_5_3.png</icon>
+        <fanart>resources/fanart_v0_5_3.jpg</fanart>
       </assets>
-      <news>v0.5.2: Visual artwork picker + in-addon edit controls (hide/show, remove duplicates, decades one closed folder); awards/decades artwork de-duplicated; Arabic settings fixed; repository OTA updates.</news>
+      <news>v0.5.3: Plain text-only picker artwork removed and replaced with modern scenic/collage source images; visual duplicates de-duplicated; edit-menu cards no longer share one image.</news>
     </extension>
   </addon>
   <addon id="repository.tariq.addons" name="Tariq Addons Repository" version="1.0.0" provider-name="Surprise_7">
