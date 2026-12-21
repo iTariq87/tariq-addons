@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <addons>
-  <addon id="plugin.video.tariq.twitchbridge" name="Twitch Bridge" version="0.5.3" provider-name="Surprise_7">
+  <addon id="plugin.video.tariq.twitchbridge" name="Twitch Bridge" version="0.6.0" provider-name="Surprise_7">
     <requires>
       <import addon="xbmc.python" version="3.0.0" />
     </requires>
@@ -8,8 +8,8 @@
       <provides>video</provides>
     </extension>
     <extension point="xbmc.addon.metadata">
-      <summary lang="ar">تصفح قنوات Twitch المتابَعة والأكثر مشاهدة والفئات، وتشغيل بدون إعلانات عبر حاوية محلية</summary>
-      <summary lang="en">Browse followed Twitch channels, top streams and categories, and watch ad-free via a local sidecar</summary>
+      <summary lang="ar">واجهة Twitch TV عربية: قنواتي والأكثر مشاهدة والفئات والبحث، وتشغيل بدون إعلانات عبر حاوية محلية</summary>
+      <summary lang="en">Twitch TV-style interface: followed channels, top streams, categories and search, ad-free via a local sidecar</summary>
       <description lang="ar">يشغّل بثوث Twitch المباشرة عبر حاوية Docker محلية تشغّل Streamlink وتمنع الإعلانات المدمجة بطريقة vaft: عند ظهور إعلان تُطلب نفس القناة بصيغة مشغّل نظيفة. مصمم لـ CoreELEC 21 Omega على Ugoos AM6B+، بدون مكتبات ثقيلة داخل Kodi. الواجهة عربية وإنجليزية حسب لغة Kodi، والتحديثات تلقائية عبر مستودع Twitch Bridge.</description>
       <description lang="en">Plays Twitch live streams through a local Docker sidecar running Streamlink, with vaft-style ad handling: when a stitched ad appears, the same channel is requested as a clean player type. Designed for CoreELEC 21 Omega on Ugoos AM6B+: no heavy dependencies inside Kodi, all resolving/filtering happens in the arm64 container. Arabic and English UI following Kodi's language setting, with automatic updates via the Twitch Bridge repository.</description>
       <platform>all</platform>
