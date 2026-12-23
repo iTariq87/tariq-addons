@@ -20,7 +20,7 @@
       </assets>
     </extension>
   </addon>
-  <addon id="plugin.video.tariq.world" name="Tariq World" version="0.5.5" provider-name="Surprise_7">
+  <addon id="plugin.video.tariq.world" name="Tariq World" version="0.5.6" provider-name="Surprise_7">
     <requires>
       <import addon="xbmc.python" version="3.0.0" />
       <import addon="plugin.video.themoviedb.helper" version="5.0.0" optional="true" />
@@ -36,10 +36,10 @@
       <platform>all</platform>
       <license>GPL-3.0-only</license>
       <assets>
-        <icon>resources/icon_v0_5_5.png</icon>
-        <fanart>resources/fanart_v0_5_5.jpg</fanart>
+        <icon>resources/icon_v0_5_6.png</icon>
+        <fanart>resources/fanart_v0_5_6.jpg</fanart>
       </assets>
-      <news>v0.5.5: Cleaner root - section descriptions and fanart fill the top, plus Hide Back Arrow (..) toggle in Artwork &amp; Edit (Kodi-wide, remote Back still works).</news>
+      <news>v0.5.6: Back-arrow toggle label now shows current state (shown/hidden) and what pressing does, noting it affects all of Kodi.</news>
     </extension>
   </addon>
   <addon id="repository.tariq.addons" name="Tariq Addons Repository" version="1.0.0" provider-name="Surprise_7">
